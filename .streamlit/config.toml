@@ -1,0 +1,38 @@
+# =====================================================================
+# StudyPilot AI - Streamlit configuration
+# ---------------------------------------------------------------------
+# Safe to commit: this file holds presentation settings only.
+# Credentials live in .streamlit/secrets.toml, which is git-ignored.
+# =====================================================================
+
+[theme]
+base = "light"
+primaryColor = "#2563EB"            # blue - primary actions
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#F1F5F9"
+textColor = "#0F172A"
+font = "sans serif"
+
+[server]
+headless = false
+runOnSave = true
+enableCORS = true
+enableXsrfProtection = true
+# Cap uploads: the app never needs a big file, and an unbounded upload
+# is an easy way to exhaust the server's memory.
+maxUploadSize = 5
+
+[browser]
+# No usage telemetry - this app handles student data.
+gatherUsageStats = false
+
+[client]
+# "type" shows only the exception type + a generic message in the browser;
+# the full traceback goes to the terminal. That keeps database details and
+# query text out of a public page. For local debugging, temporarily change
+# this to "full" (the boolean true/false form is deprecated in 1.59).
+showErrorDetails = "type"
+toolbarMode = "minimal"
+
+[logger]
+level = "info"

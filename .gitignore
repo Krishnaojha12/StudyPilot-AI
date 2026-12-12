@@ -1,0 +1,93 @@
+# =====================================================================
+# StudyPilot AI - .gitignore
+# ---------------------------------------------------------------------
+# RULE: this file must be correct BEFORE the first commit. Once a secret
+# is committed it stays in the history even if you delete the file later,
+# so the only safe fix is to never commit it.
+# =====================================================================
+
+# --- 1. SECRETS: never commit these ----------------------------------
+# Real credentials. Copy the template instead:  copy .env.example .env
+.env
+.env.*
+!.env.example
+
+# Streamlit's local secrets store (holds the Supabase anon key and the
+# Adaption API key).
+.streamlit/secrets.toml
+.streamlit/secrets.*.toml
+
+# Credential / key file formats that must never be tracked.
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+credentials.json
+service-account*.json
+*service_role*
+*service-role*
+
+# OS / editor leftovers that sometimes contain pasted keys.
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+
+# --- 2. PYTHON: build + cache artefacts ------------------------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.pyd
+
+# Virtual environments (keep the name you actually use, or add yours).
+.venv/
+venv/
+env/
+ENV/
+.python-version
+
+# Packaging / build output.
+build/
+dist/
+*.egg-info/
+.eggs/
+pip-wheel-metadata/
+
+# Tooling caches.
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+.coverage.*
+coverage.xml
+htmlcov/
+.tox/
+
+# --- 3. JUPYTER / DATA: student data must not be committed -----------
+.ipynb_checkpoints/
+
+# Real student data. The database is the source of truth, not CSV dumps.
+# Leading slash = repository root only, so `src/data/` (the data-access
+# package) stays trackable.
+/data/
+*.sqlite
+*.sqlite3
+*.db
+
+# Exported reports / logs may contain student names.
+*.log
+exports/
+reports/*.pdf
+
+# --- 4. OS / IDE ------------------------------------------------------
+
+.vscode/
+.idea/
+*.code-workspace
+
+
+# Oxcode internal project notes
+.oxcode-memory/
