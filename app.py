@@ -684,8 +684,6 @@ st.markdown(
         outline-offset: 3px !important;
     }
 
-
-
     </style>
     """,
     unsafe_allow_html=True,
