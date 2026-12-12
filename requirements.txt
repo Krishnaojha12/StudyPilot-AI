@@ -3,6 +3,4 @@
 streamlit==1.59.2
 supabase==2.34.1
 python-dotenv==1.2.1
-pandas==3.0.3
-numpy==2.5.0
-plotly==6.9.0
+adaption==0.21.0
