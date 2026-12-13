@@ -90,8 +90,8 @@ The recovery process uses deterministic Python logic rather than depending on an
 | Database | Supabase PostgreSQL |
 | Authentication | Supabase Auth |
 | AI Integration | Adaption API |
-| Data Processing | Pandas, NumPy |
-| Visualization | Plotly |
+| Scheduling Engine | Pure-Python deterministic planner (`src/planner/recovery.py`) |
+| Visualization | Streamlit metrics, progress bars and custom CSS theme |
 | Configuration | python-dotenv |
 | Version Control | Git and GitHub |
 
